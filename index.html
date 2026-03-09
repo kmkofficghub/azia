@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html lang="ru">
+	 <head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!------------favicon------------>
+	<link rel="icon" href="img/favicon/favicon.ico" type="image/svg+xml"/>
+	<!------------style------------>
+	<link rel="stylesheet" href="css/style.min.css?_v=20221026181425">
+	<title>Главная</title>
+</head>
+	<body>
+		<header class="header">
+    <div class="header__container">
+        <div class="header__wrapper">
+            <div class="header__main flex cv">
+                <button class="header__menu js-open-modal" data-modal="2">
+                    <svg class="icon">
+                        <use xlink:href="img/icons/icons.svg#menu"></use>
+                    </svg>
+                </button>
+                <a href="./index.html" class="header__logo flex cv">
+                    <div>
+                        <svg class="icon">
+                            <use xlink:href="img/icons/icons.svg#logo"></use>
+                        </svg>
+                    </div>
+                    <p>
+                        Галерея Колониального Интерьера 
+                    </p>
+                </a>
+                <div class="header__btn">
+                    <a href="./goods.html">Каталог</a>
+                    <a href="./proposal.html">Мебель под заказ</a>
+                    <a href="./contacts.html">Контакты</a>
+                </div>
+                <div class="header__tel">
+                    <a href="tel:+74993940379" class="header__number">+7 (499) 394-03-79</a>
+                    <button class="header__call js-open-modal" data-modal="1">Обратный звонок</button>
+                </div>
+                <div class="header__block flex cv sb">
+                    <button class="header__block-item icon-call js-open-modal" data-modal="1">
+                        <svg class="icon">
+                            <use xlink:href="img/icons/icons.svg#icon-call"></use>
+                        </svg>
+                    </button>
+                    <button class="header__block-item icon-search">
+                        <svg class="icon">
+                            <use xlink:href="img/icons/icons.svg#search"></use>
+                        </svg>
+                    </button>
+                    <!-- Удаяяем clear-active если в избранном ничего нету -->
+                    <button class="header__block-item js-open-modal clear-active" data-modal="3">
+                        <svg class="icon icon-like">
+                            <use xlink:href="img/icons/icons.svg#like"></use>
+                        </svg>
+                        <span class="flex-cc">3</span>
+                        <div class="shop-clear">
+                            <div class="shop-clear__triangle"></div>
+                            В избранном пусто
+                        </div>
+                    </button>
+                    <!-- Удаяяем clear-active если в корзине ничего нету -->
+                    <button class="header__block-item js-open-modal clear-active" data-modal="4">
+                        <svg class="icon icon-shop">
+                            <use xlink:href="img/icons/icons.svg#shop"></use>
+                        </svg>
+                        <span class="flex-cc">12</span>
+                        <div class="shop-clear">
+                            <div class="shop-clear__triangle"></div>
+                            В корзине пусто
+                        </div>
+                    </button>
+                </div>
+            </div>
+            <div class="header__search">
+                <div class="header__search-wrapper">
+                    <input type="text" class="header__find" placeholder="Поиск">
+                    <div class="header__search-btn">
+                        <svg class="icon header__search-icon">
+                            <use xlink:href="img/icons/icons.svg#search"></use>
+                        </svg>
+                        <svg class="icon header__search-close">
+                            <use xlink:href="img/icons/icons.svg#close-icon"></use>
+                        </svg>
+                    </div>
+                </div>
+                <div class="header__search-list">
+                    <a href="#">Текстовая ссылка</a>
+                    <a href="#">Текстовая ссылка</a>
+                    <a href="#">Текстовая ссылка</a>
+                    <a href="#">Текстовая ссылка</a>
+                    <a href="#">Текстовая ссылка</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+		<main class="wrapper">
+			<section class="offer-section">
+				<div class="container">
+					<div class="offer flex">
+						<div class="offer__info">
+							<img src="img/main/main-icon.svg" alt="icon">
+							<p class="offer__info-text">
+								Изготовленно вручную на маленьких фабриках и мануфактурах Индии.
+							</p>
+							<a href="#" class="offer__info-address">
+								<p>ул. Новопесчаная,</p>
+								<p> д. 23, корп.4</p>
+							</a>
+						</div>
+						<div class="offer__main">
+							<h1>
+								Галерея колониального интерьера
+							</h1>
+							<div class="offer__contact flex cv">
+								<a href="#" class="flex" rel="nofollow">
+									<svg class="icon">
+										<use xlink:href="img/icons/icons.svg#social-ws"></use>
+									</svg>
+								</a>
+								<a href="#" class="flex" rel="nofollow">
+									<svg class="icon">
+										<use xlink:href="img/icons/icons.svg#social-tel"></use>
+									</svg>
+								</a>
+								<p>
+									Есть вопросы? Ответим!
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="advantages-section element-animation">
+				<div class="container">
+					<div class="advantages">
+						<div class="advantages__wrapper section-ml300">
+							<h2 class="title block-md">
+								Более <br> <span>20 лет</span> на рынке
+							</h2>
+							<div class="swiper-advantages swiper">
+								<div class="swiper-wrapper">
+									<h2 class="title block-lg">
+										Более <span>20 лет</span> на рынке
+									</h2>
+									<div class="swiper-slide">
+										<div class="advantages__item">
+											<div class="advantages__img">
+												<img src="img/main/advantages-one.svg" alt="img">
+											</div>
+											<p class="advantages__info">Эксклюзив</p>
+											<p class="advantages__text">Мебель из массива ценных пород - полисандр, дерево манго</p>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="advantages__item">
+											<div class="advantages__img">
+												<img src="img/main/advantages-two.svg" alt="img">
+											</div>
+											<p class="advantages__info">На заказ</p>
+											<p class="advantages__text">На заказ можно сделать любую понравившуюся вещь</p>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="advantages__item">
+											<div class="advantages__img">
+												<img src="img/main/advantages-three.svg" alt="img">
+											</div>
+											<p class="advantages__info">Ценные породы дерева</p>
+											<p class="advantages__text">Мебель из массива ценных пород - полисандр, дерево манго</p>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="advantages__item">
+											<div class="advantages__img">
+												<img src="img/main/advantages-four.svg" alt="img">
+											</div>
+											<p class="advantages__info">Доступно всем</p>
+											<p class="advantages__text">Лучшие изделия по доступным ценам</p>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-button-next">
+									<svg class="icon">
+										<use xlink:href="img/icons/icons.svg#arrow"></use>
+									</svg>
+								</div>
+								<div class="swiper-button-prev">
+									<svg class="icon">
+										<use xlink:href="img/icons/icons.svg#arrow"></use>
+									</svg>
+								</div>
+							  </div>
+						</div>
+					</div>
+					<div class="back-line">
+						<svg class="block-smMore" width="1920" height="1477" viewBox="0 0 1920 1477" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path class="path" stroke-miterlimit="10" d="M1976 1C1949.5 873 1323.5 921.5 824.5 933C325.499 944.5 96.9998 760.5 46.5 651.5C-3.99979 542.5 32.5 326.5 256.499 423C480.499 519.5 522.5 950 434.5 1130C346.5 1310 99.2 1461.3 -36 1476.5" stroke="#D5D1CD"/>
+						</svg>
+						<svg class="block-sm" width="511" height="532" viewBox="0 0 511 532" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path d="M1 0C1 294.5 185.5 348.5 311 348.5C436.5 348.5 532 292 564 248.5C596 205 571.589 117.14 491.764 151.869C411.94 186.597 396.972 341.524 428.332 406.302C459.692 471.08 547.82 525.53 596 531" stroke="#D5D1CD"/>
+						</svg>
+					</div>
+				</div>
+			</section>
+			<section class="beauty-section">
+				<div class="container">
+					<div class="beauty">
+						<div class="content flex">
+							<div class="content__title">
+								<p>О нас</p>
+							</div>
+							<div class="content__info">
+								<h2 class="title">
+									Живая <span>красота</span> восточной атмосферы, в сочетании со стилем старой <span>Англии</span> и <span>Франции</span>
+								</h2>
+							</div>
+						</div>
+						<div class="beauty__wrapper flex section-ml300">
+							<div class="beauty__text flex dc">
+								<p>
+									Шкафы и комоды, кровати, сундуки, ширмы, стулья и кресла, обеденные и журнальные столы, рамы для зеркал, светильники и всевозможные предметы интерьера сделаны из массива палисандра и дерева манго. Некоторые предметы мебели и интерьера инкрустированы латунной чеканкой и украшены керамической плиткой и коваными решетками "джали". Многообразная цветовая гамма изделий и причудливая резьба способны украсить любой интерьер и придать ему изысканный шарм!
+								</p>
+								<a href="#" class="button-main">
+									<div class="more__btn flex cv">
+										<div>
+											<svg class="icon">
+												<use xlink:href="img/icons/icons.svg#arrow"></use>
+											</svg>
+										</div>
+										<p>
+											Подробнее
+										</p>
+									</div>
+								</a>
+							</div>
+							<div class="beauty__img">
+								<div class="element-animation">
+									<picture><source srcset="img/main/beauty-one.webp" type="image/webp"><img src="img/main/beauty-one.png" alt="img"></picture>
+								</div>
+								<div class="element-animation">
+									<picture><source srcset="img/main/beauty-two.webp" type="image/webp"><img src="img/main/beauty-two.png" alt="img"></picture>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="product-section element-animation">
+				<div class="container">
+					<div class="product">
+						<div class="content flex">
+							<div class="content__title">
+								<p>Товары</p>
+							</div>
+							<div class="content__info">
+								<h2 class="title">
+									Мебель и предметы интерьера из Индии <span>ручной работы</span>
+								</h2>
+							</div>
+						</div>
+						<div class="product__wrapper swiper-cart swiper">
+							<div class="swiper-wrapper">
+								<div class="swiper-slide">
+									<div class="cart">
+										<button class="cart__like">
+											<svg class="icon">
+												<use xlink:href="img/icons/icons.svg#cart-like"></use>
+											</svg>
+										</button>
+										<a href="#">
+											<div class="cart__img">
+												<div class="cart-label">
+													<div class="cart-label__stock">
+														В наличии
+													</div>
+													<div class="cart-label__new">
+														Новинка
+													</div>
+												</div>
+												<picture><source srcset="img/cart/cart-one.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/cart/cart-one.png" alt="img"></picture>
+												<p class="cart-number">Арт. ТШ-1505/1</p>
+											</div>
+											<p class="cart__name">
+												Стол журнальный
+											</p>
+											<p class="cart__material">
+												Красное дерево
+											</p>
+										</a>
+										<div class="cart__wrapper">
+											<p class="cart__price">145 000 ₽</p>
+											<button class="cart-buy">
+												<svg class="icon icon-shop">
+													<use xlink:href="img/icons/icons.svg#cart-buy"></use>
+												</svg>
+											</button>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="cart">
+										<button class="cart__like">
+											<svg class="icon">
+												<use xlink:href="img/icons/icons.svg#cart-like"></use>
+											</svg>
+										</button>
+										<a href="#">
+											<div class="cart__img">
+												<div class="cart-label">
+													<div class="cart-label__stock">
+														В наличии
+													</div>
+													<div class="cart-label__new">
+														Новинка
+													</div>
+												</div>
+												<picture><source srcset="img/cart/cart-two.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/cart/cart-two.png" alt="img"></picture>
+												<p class="cart-number">Арт. ТШ-1505/1</p>
+											</div>
+											<p class="cart__name">
+												Шкаф-стеллаж
+											</p>
+											<p class="cart__material">
+												Дерево
+											</p>
+										</a>
+										<div class="cart__wrapper">
+											<p class="cart__price">145 000 ₽</p>
+											<button class="cart-buy">
+												<svg class="icon icon-shop">
+													<use xlink:href="img/icons/icons.svg#cart-buy"></use>
+												</svg>
+											</button>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="cart">
+										<button class="cart__like">
+											<svg class="icon">
+												<use xlink:href="img/icons/icons.svg#cart-like"></use>
+											</svg>
+										</button>
+										<a href="#">
+											<div class="cart__img">
+												<div class="cart-label">
+													<div class="cart-label__stock">
+														В наличии
+													</div>
+												</div>
+												<picture><source srcset="img/cart/cart-three.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/cart/cart-three.png" alt="img"></picture>
+												<p class="cart-number">Арт. ТШ-1505/1</p>
+											</div>
+											<p class="cart__name">
+												Стол журнальный
+											</p>
+											<p class="cart__material">
+												Дерево, металл
+											</p>
+										</a>
+										<div class="cart__wrapper">
+											<p class="cart__price">145 000 ₽</p>
+											<button class="cart-buy">
+												<svg class="icon icon-shop">
+													<use xlink:href="img/icons/icons.svg#cart-buy"></use>
+												</svg>
+											</button>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="cart">
+										<button class="cart__like">
+											<svg class="icon">
+												<use xlink:href="img/icons/icons.svg#cart-like"></use>
+											</svg>
+										</button>
+										<a href="#">
+											<div class="cart__img">
+												<div class="cart-label">
+													<div class="cart-label__stock">
+														В наличии
+													</div>
+												</div>
+												<picture><source srcset="img/cart/cart-four.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/cart/cart-four.png" alt="img"></picture>
+												<p class="cart-number">Арт. ТШ-1505/1</p>
+											</div>
+											<p class="cart__name">
+												Тумбочка
+											</p>
+											<p class="cart__material">
+												Дерео
+											</p>
+										</a>
+										<div class="cart__wrapper">
+											<p class="cart__price">145 000 ₽</p>
+											<button class="cart-buy">
+												<svg class="icon icon-shop">
+													<use xlink:href="img/icons/icons.svg#cart-buy"></use>
+												</svg>
+											</button>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="cart">
+										<button class="cart__like">
+											<svg class="icon">
+												<use xlink:href="img/icons/icons.svg#cart-like"></use>
+											</svg>
+										</button>
+										<a href="#">
+											<div class="cart__img">
+												<div class="cart-label">
+													<div class="cart-label__stock">
+														В наличии
+													</div>
+												</div>
+												<picture><source srcset="img/cart/cart-five.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/cart/cart-five.png" alt="img"></picture>
+												<p class="cart-number">Арт. ТШ-1505/1</p>
+											</div>
+											<p class="cart__name">
+												Скамья
+											</p>
+											<p class="cart__material">
+												Дерево
+											</p>
+										</a>
+										<div class="cart__wrapper">
+											<p class="cart__price">145 000 ₽</p>
+											<button class="cart-buy">
+												<svg class="icon icon-shop">
+													<use xlink:href="img/icons/icons.svg#cart-buy"></use>
+												</svg>
+											</button>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-slide">
+									<div class="advice__item element-animation">
+										<div class="advice__info">
+											<div class="advice__icon">
+												<img src="img/main/advice-icon.svg" alt="icon">
+											</div>
+											<h3>
+												Каталог товаров
+											</h3>
+										</div>
+										<a href="./goods.html" class="advice__btn button-main">
+											<div class="more__btn flex cv">
+												<div>
+													<svg class="icon">
+														<use xlink:href="img/icons/icons.svg#arrow"></use>
+													</svg>
+												</div>
+												<p>
+													Перейти в каталог
+												</p>
+											</div>
+										</a>
+									</div>
+								</div>
+								<a href="./goods.html" class="product__btn more button-main">
+									<div class="more__btn flex cv">
+										<div>
+											<svg class="icon">
+												<use xlink:href="img/icons/icons.svg#arrow"></use>
+											</svg>
+										</div>
+										<p>
+											Перейти в каталог
+										</p>
+									</div>
+								</a>
+							</div>
+							<div class="swiper-pagination"></div>
+						</div>
+					</div>
+					<div class="back-line">
+						<svg width="1920" height="889" viewBox="0 0 1920 889" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path d="M2042.5 689C1725 899 1148 1019.5 1178.5 652C1209 284.5 1793.5 198 1614 448C1434.5 698 110.5 652 -219 1" stroke="#D5D1CD"/>
+						</svg>
+					</div>
+				</div>
+			</section>
+			<section class="catalog-section">
+				<div class="container">
+					<div class="catalog">
+						<div class="content flex">
+							<div class="content__title">
+								<p>Каталог</p>
+							</div>
+							<div class="content__info">
+								<a href="#" class="catalog__item">
+									<h2 class="title">
+										Мебель
+										<div class="content__img">
+											<picture><source srcset="img/main/catalogimg-one.webp" type="image/webp"><img src="img/main/catalogimg-one.png" alt="img"></picture>
+										</div>
+									</h2>
+									<p>
+										132
+									</p>
+									<h2 class="title gray">
+										/
+									</h2>
+								</a>
+								<a href="#" class="catalog__item">
+									<h2 class="title">
+										Предметы интерьера
+										<div class="content__img">
+											<picture><source srcset="img/main/catalogimg-two.webp" type="image/webp"><img src="img/main/catalogimg-two.png" alt="img"></picture>
+										</div>
+									</h2>
+									<p>
+										12
+									</p>
+									<h2 class="title gray">
+										/
+									</h2>
+								</a>
+								<a href="#" class="catalog__item">
+									<h2 class="title">
+										Текстиль
+										<div class="content__img">
+											<picture><source srcset="img/main/catalogimg-three.webp" type="image/webp"><img src="img/main/catalogimg-three.png" alt="img"></picture>
+										</div>
+									</h2>
+									<p>
+										45
+									</p>
+									<h2 class="title gray">
+										/
+									</h2>
+								</a>
+								<a href="#" class="catalog__item">
+									<h2 class="title">
+										Бижутерия
+										<div class="content__img">
+											<picture><source srcset="img/main/catalogimg-four.webp" type="image/webp"><img src="img/main/catalogimg-four.png" alt="img"></picture>
+										</div>
+									</h2>
+									<p>
+										2
+									</p>
+									<h2 class="title gray">
+										/
+									</h2>
+								</a>
+								<a href="#" class="catalog__item">
+									<h2 class="title">
+										Антиквариат
+										<div class="content__img">
+											<picture><source srcset="img/main/catalogimg-five.webp" type="image/webp"><img src="img/main/catalogimg-five.png" alt="img"></picture>
+										</div>
+									</h2>
+									<p>
+										1032
+									</p>
+									<h2 class="title gray">
+										/
+									</h2>
+								</a>
+								<a href="#" class="catalog__item">
+									<h2 class="title">
+										Игрушки
+										<div class="content__img">
+											<picture><source srcset="img/main/catalogimg-six.webp" type="image/webp"><img src="img/main/catalogimg-six.png" alt="img"></picture>
+										</div>
+									</h2>
+									<p>
+										23
+									</p>
+									<h2 class="title gray">
+										/
+									</h2>
+								</a>
+								<a href="#" class="catalog__item">
+									<h2 class="title">
+										Шкатулки, сундучки
+										<div class="content__img">
+											<picture><source srcset="img/main/catalogimg-seven.webp" type="image/webp"><img src="img/main/catalogimg-seven.png" alt="img"></picture>
+										</div>
+									</h2>
+									<p>
+										4
+									</p>
+									<h2 class="title gray">
+										/
+									</h2>
+								</a>
+								<a href="#" class="catalog__item">
+									<h2 class="title">
+										Новинки
+										<div class="content__img">
+											<picture><source srcset="img/main/catalogimg-eight.webp" type="image/webp"><img src="img/main/catalogimg-eight.png" alt="img"></picture>
+										</div>
+									</h2>
+									<p>
+										12
+									</p>
+								</a>
+							</div>
+						</div>
+						<div class="catalog__wrapper section-ml300">
+							<div class="catalog__img element-animation">
+								<picture><source srcset="img/main/catalog-one.webp" type="image/webp"><img src="img/main/catalog-one.png" alt="img"></picture>
+							</div>
+							<div class="catalog__img element-animation">
+								<picture><source srcset="img/main/catalog-two.webp" type="image/webp"><img src="img/main/catalog-two.png" alt="img"></picture>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="advice-section element-animation">
+				<div class="container">
+					<div class="advice">
+						<div class="content flex">
+							<div class="content__title">
+								<p>Статьи</p>
+							</div>
+							<div class="content__info">
+								<h2 class="title">
+									<span>Статьи и советы</span> для вашего дома
+								</h2>
+							</div>
+						</div>
+						<div class="advice__wrapper section-ml300">
+							<div class="swiper swiper-advice">
+								<div class="swiper-wrapper">
+									<div class="swiper-slide">
+										<div class="advice__item element-animation">
+											<div class="advice__info">
+												<div class="advice__icon">
+													<img src="img/main/advice-icon.svg" alt="icon">
+												</div>
+												<p class="advice__title">
+													Вещи с историей: как вписать антикварную мебель в современный интерьер
+												</p>
+												<p class="advice__text">
+													Консольные столы предназначены для размещения в местах, где более крупный предмет мебели будет выглядеть слишком громоздким. Они бывают самых разных стилей, размеров, материалов, и могут быть как просто декоративными, так и вполне функциональными. 
+												</p>
+											</div>
+											<a href="#" class="advice__btn button-main">
+												<div class="more__btn flex cv">
+													<div>
+														<svg class="icon">
+															<use xlink:href="img/icons/icons.svg#arrow"></use>
+														</svg>
+													</div>
+													<p>
+														Подробнее
+													</p>
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="advice__item element-animation">
+											<div class="advice__info">
+												<div class="advice__icon">
+													<img src="img/main/advice-icon.svg" alt="icon">
+												</div>
+												<p class="advice__title">
+													Руководство по поиску идеального освещения
+												</p>
+												<p class="advice__text">
+													Освещение является одной из наиболее важных характеристик, которую следует учитывать
+												</p>
+											</div>
+											<a href="#" class="advice__btn button-main">
+												<div class="more__btn flex cv">
+													<div>
+														<svg class="icon">
+															<use xlink:href="img/icons/icons.svg#arrow"></use>
+														</svg>
+													</div>
+													<p>
+														Подробнее
+													</p>
+												</div>
+											</a>
+										</div>
+									</div>
+									<div class="swiper-slide">
+										<div class="advice__item element-animation">
+											<div class="advice__info">
+												<div class="advice__icon">
+													<img src="img/main/advice-icon.svg" alt="icon">
+												</div>
+												<p class="advice__title">
+													Оазис в пустыне: вилла Ива Сен-Лорана в саду Мажорель
+												</p>
+												<p class="advice__text">
+													Сегодня ведущие архитекторы и градостроители мира ломают голову, как вписать природу в монументальные постройки, чтобы добиться оптимальной гармонии, а ведь стоит всего лишь обратить внимание на уже разработанные  
+												</p>
+											</div>
+											<a href="#" class="advice__btn button-main">
+												<div class="more__btn flex cv">
+													<div>
+														<svg class="icon">
+															<use xlink:href="img/icons/icons.svg#arrow"></use>
+														</svg>
+													</div>
+													<p>
+														Подробнее
+													</p>
+												</div>
+											</a>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-pagination"></div>
+							</div>
+						</div>
+					</div>
+					<div class="back-line">
+						<svg class="block-smMore" width="1920" height="918" viewBox="0 0 1920 918" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path d="M1955 0.498047C1780.5 610.998 580.5 740.498 301 540.998C21.5 341.498 107 -28.5 301 15C495 58.5 597 470.499 388.5 740.498C180 1010.5 -219.5 934.998 -272 755.998" stroke="#D5D1CD"/>
+						</svg>
+						<svg class="block-sm" width="768" height="457" viewBox="0 0 768 457" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path d="M1068 1.00098C981.416 303.921 385.996 368.177 247.313 269.188C108.63 170.199 151.053 -13.3874 247.313 8.1966C343.573 29.7806 394.183 234.208 290.729 368.177C187.275 502.145 -10.9504 464.684 -37 375.867" stroke="#D5D1CD"/>
+						</svg>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer class="footer">
+    <div class="container">
+        <div class="footer__top">
+            <div class="footer__contact">
+                <div class="footer__tel">
+                    <a href="tel:+74993940379">+7 (499) 394-03-79</a>
+                </div>
+                <div class="footer__address">
+                    г. Москва, ул. Новопесчаная, д. 23, корп.4
+                </div>
+                <div class="footer__mail">
+                    <a href="mailto:lvin-art@mail.ru">lvin-art@mail.ru</a>
+                </div>
+                <div class="footer__icon block-icon">
+                    <a href="#" class="flex-cc">
+                        <svg class="icon">
+                            <use xlink:href="img/icons/icons.svg#social-tel"></use>
+                        </svg>
+                    </a>
+                    <a href="#" class="flex-cc">
+                        <svg class="icon">
+                            <use xlink:href="img/icons/icons.svg#social-ws"></use>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer__btn">
+                <a href="#">О магазине</a>
+                <a href="#">Статьи</a>
+                <a href="./contacts.html">Контакты</a>
+                <a href="#">Новинки</a>
+                <a href="#">Антиквариат</a>
+                <a href="./proposal.html">Мебель под заказ</a>
+                <a href="#">Мебель</a>
+                <a href="#">Предметы интерьера</a>
+                <a href="#">Шкатулки, сундучки</a>
+                <a href="#">Текстиль</a>
+                <a href="#">Игрушки</a>
+                <a href="#">Бижутерия</a>
+                <a href="#">Свет</a>
+                <a href="#">Женские сумочки</a>
+                <a href="#">Изделия из мрамора и камня</a>
+            </div>
+        </div>
+        <div class="footer__bot">
+            <p class="footer__date"></p>
+            <a href="#" class="footer__bottom-politic">Политика конфиденциальности</a>
+            <a href="#" class="footer__bottom-agreement">Пользовательское соглашение</a>
+            <a href="https://siart.pro/" target="_blank" class="footer__developers flex cv">
+                <svg class="icon">
+                    <use xlink:href="img/icons/icons.svg#developers"></use>
+                </svg>
+                <p>
+                    Разработка сайта
+                </p>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<div id="toTop" class="flex-cc">
+    <svg class="icon">
+        <use xlink:href="img/icons/icons.svg#toTop"></use>
+    </svg>
+</div>
+
+<div class="modal modal-right modal-call modal-connection" data-modal="1">
+    <div class="modal__close">
+        <svg class="icon modal__cross js-modal-close">
+            <use xlink:href="img/icons/icons.svg#close-icon"></use>
+        </svg>
+    </div>
+    <div class="modal__wrapper modal-contact modal-start">
+        <h2 class="title">
+            обратный звонок
+        </h2>
+        <p class="modal__fill">
+            Заполните форму и наш менеджер скоро свяжется с вами
+        </p>
+        <div class="form">
+            <div class="block-name">
+                <input type="text" placeholder="Имя" class="form__name">
+                <p class="text-error">Поле обязательно к заполнению</p>
+            </div>
+            <div class="block-tel">
+                <input type="tel" placeholder="Телефон" class="form__tel">
+                <p class="text-error">Введите номер телефона</p>
+            </div>
+            <div class="form__send">
+                <button class="main-btn form__btn">Отправить</button>
+                <div class="form__acceptance flex cv">
+                    <label class="chek-container">
+                        <input type="checkbox" class="form__chekbox">
+                        <span class="checkmark"></span>
+                    </label>
+                    <p>
+                        Я согласен с условиями <a href="#" target="_blank">пользовательского соглашения.</a>
+                    </p>
+                    <p class="text-error">Поле обязательно к заполнению</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal__wrapper modal-contact modal-thx">
+        <div class="center">
+            <h2 class="title">
+                Спасибо!
+            </h2>
+            <p>
+                Наш менеджер скоро свяжется с вами
+            </p>
+        </div>
+        <button class="main-btn js-modal-close">Хорошо</button>
+    </div>
+</div>
+<div class="modal modal-right modal-order modal-connection" data-modal="5">
+    <div class="modal__close">
+        <svg class="icon modal__cross js-modal-close">
+            <use xlink:href="img/icons/icons.svg#close-icon"></use>
+        </svg>
+    </div>
+    <div class="modal__wrapper modal-contact modal-start">
+        <h2 class="title">
+            заказать
+        </h2>
+        <div class="modal-order__product flex cv">
+            <div class="modal-order__img">
+                <picture><source srcset="img/goods/goods12.webp" type="image/webp"><img class="cart__img-item" src="img/goods/goods12.png" alt="img"></picture>
+            </div>
+            <p class="modal-order__text">
+                Браслет с вставками из стекла и дерева
+            </p>
+        </div>
+        <p class="modal__fill">
+            Заполните форму и наш менеджер скоро свяжется с вами
+        </p>
+        <div class="form">
+            <div class="block-name">
+                <input type="text" placeholder="Имя" class="form__name">
+                <p class="text-error">Поле обязательно к заполнению</p>
+            </div>
+            <div class="block-tel">
+                <input type="tel" placeholder="Телефон" class="form__tel">
+                <p class="text-error">Введите номер телефона</p>
+            </div>
+            <div class="block-name">
+                <input type="text" placeholder="Комментарий" class="form__name">
+            </div>
+            <div class="form__send">
+                <button class="main-btn form__btn">Отправить</button>
+                <div class="form__acceptance flex cv">
+                    <label class="chek-container">
+                        <input type="checkbox" class="form__chekbox">
+                        <span class="checkmark"></span>
+                    </label>
+                    <p>
+                        Я согласен с условиями <a href="#" target="_blank">пользовательского соглашения.</a>
+                    </p>
+                    <p class="text-error">Поле обязательно к заполнению</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal__wrapper modal-contact modal-thx">
+        <div class="center">
+            <h2 class="title">
+                Спасибо!
+            </h2>
+            <p>
+                Наш менеджер скоро свяжется с вами
+            </p>
+        </div>
+        <button class="main-btn js-modal-close">Хорошо</button>
+    </div>
+</div>
+
+<div class="modal modal-left modal-menu" data-modal="2">
+    <div class="modal__close">
+        <svg class="icon modal__cross js-modal-close">
+            <use xlink:href="img/icons/icons.svg#close-icon"></use>
+        </svg>
+    </div>
+    <div class="header__menu-wrapper flex dc">
+        <div class="header__menu-top">
+            <a href="#" class="header__logo flex cv">
+                <div>
+                    <img src="img/header/menu-logo.svg" alt="logo">
+                </div>
+                <p>
+                    Галерея Колониального Интерьера 
+                </p>
+            </a>
+        </div>
+        <div class="header__menu-center">
+            <div class="header__menu-btn">
+                <div class="header__menu-item">
+                    <button class="header__menu-back back-oneLevel">Назад</button>
+                    <h2 class="title header__menu-title">Каталог</h2>
+                    <ul class="header__menu-product" data-simplebar>
+                        <h2 class="title">Каталог</h2>
+                        <li class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Мебель</p>
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#toTop"></use>
+                                </svg>
+                            </div>
+                            <div class="header__li-wrapper">
+                                <button class="header__menu-back back-twoLevel">Назад</button>
+                                <div class="header__li-init" data-simplebar>
+                                    <h2 class="title">Мебель</h2>
+                                    <a href="#">Двери, порталы, паркет</a>
+                                    <a href="#">Диваны, скамейки, банкетки</a>
+                                    <a href="#">Качели, качалки</a>
+                                    <a href="#">Комоды, тумбы под TV</a>
+                                    <a href="#">Кресла</a>
+                                    <a href="#">Кровати</a>
+                                    <a href="#">Подставки, колонны, кронштейны</a>
+                                    <a href="#">Полки настенные, напольные</a>
+                                    <a href="#">Столы, консоли</a>
+                                    <a href="#">Стулья</a>
+                                    <a href="#">Сундуки</a>
+                                    <a href="#">Табуреты</a>
+                                    <a href="#">Тумбочки</a>
+                                    <a href="#">Ширмы</a>
+                                    <a href="#">Шкафы, стеллажи, этажерки</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Предметы интерьера</p>
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#toTop"></use>
+                                </svg>
+                            </div>
+                            <div class="header__li-wrapper">
+                                <button class="header__menu-back back-twoLevel">Назад</button>
+                                <div class="header__li-init" data-simplebar>
+                                    <h2 class="title">Предметы интерьера</h2>
+                                    <a href="#">Мебель</a>
+                                    <a href="#">Диваны</a>
+                                    <a href="#">Лампы</a>
+                                    <a href="#">Комоды</a>
+                                    <a href="#">Кресла</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Шкатулки, сундучки</p>
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#toTop"></use>
+                                </svg>
+                            </div>
+                            <div class="header__li-wrapper">
+                                <button class="header__menu-back back-twoLevel">Назад</button>
+                                <div class="header__li-init" data-simplebar>
+                                    <h2 class="title">Шкатулки, сундучки</h2>
+                                    <a href="#">Тест 1</a>
+                                    <a href="#">Тест 2</a>
+                                    <a href="#">Тест 3</a>
+                                    <a href="#">Тест 4</a>
+                                    <a href="#">Тест 5</a>
+                                    <a href="#">Тест 6</a>
+                                    <a href="#">Тест 7</a>
+                                    <a href="#">Тест 8</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Текстиль</p>
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#toTop"></use>
+                                </svg>
+                            </div>
+                            <div class="header__li-wrapper">
+                                <button class="header__menu-back back-twoLevel">Назад</button>
+                                <div class="header__li-init" data-simplebar>
+                                    <h2 class="title">Текстиль</h2>
+                                    <a href="#">Тест 3</a>
+                                    <a href="#">Тест 4</a>
+                                    <a href="#">Тест 5</a>
+                                    <a href="#">Тест 6</a>
+                                    <a href="#">Тест 7</a>
+                                    <a href="#">Тест 8</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Бижутерия</p>
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#toTop"></use>
+                                </svg>
+                            </div>
+                            <div class="header__li-wrapper">
+                                <button class="header__menu-back back-twoLevel">Назад</button>
+                                <div class="header__li-init" data-simplebar>
+                                    <h2 class="title">Бижутерия</h2>
+                                    <a href="#">Тест 1</a>
+                                    <a href="#">Тест 2</a>
+                                    <a href="#">Тест 3</a>
+                                    <a href="#">Тест 4</a>
+                                    <a href="#">Тест 5</a>
+                                    <a href="#">Тест 6</a>
+                                    <a href="#">Тест 7</a>
+                                    <a href="#">Тест 8</a>
+                                    <a href="#">Тест 9</a>
+                                    <a href="#">Тест 10</a>
+                                    <a href="#">Тест 11</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Свет</p>
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#toTop"></use>
+                                </svg>
+                            </div>
+                            <div class="header__li-wrapper">
+                                <button class="header__menu-back back-twoLevel">Назад</button>
+                                <div class="header__li-init" data-simplebar>
+                                    <h2 class="title">Свет</h2>
+                                    <a href="#">Тест 1</a>
+                                    <a href="#">Тест 2</a>
+                                    <a href="#">Тест 3</a>
+                                    <a href="#">Тест 4</a>
+                                    <a href="#">Тест 5</a>
+                                    <a href="#">Тест 6</a>
+                                    <a href="#">Тест 7</a>
+                                    <a href="#">Тест 8</a>
+                                    <a href="#">Тест 9</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Женские сумочки</p>
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#toTop"></use>
+                                </svg>
+                            </div>
+                            <div class="header__li-wrapper">
+                                <button class="header__menu-back back-twoLevel">Назад</button>
+                                <div class="header__li-init" data-simplebar>
+                                    <h2 class="title">Женские сумочки</h2>
+                                    <a href="#">Тест 1</a>
+                                    <a href="#">Тест 2</a>
+                                    <a href="#">Тест 3</a>
+                                    <a href="#">Тест 4</a>
+                                    <a href="#">Тест 5</a>
+                                    <a href="#">Тест 7</a>
+                                    <a href="#">Тест 8</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Изделия из мрамора и натурального камня</p>
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#toTop"></use>
+                                </svg>
+                            </div>
+                            <div class="header__li-wrapper">
+                                <button class="header__menu-back back-twoLevel">Назад</button>
+                                <div class="header__li-init" data-simplebar>
+                                    <h2 class="title">Изделия из мрамора и натурального камня</h2>
+                                    <a href="#">Тест 1</a>
+                                    <a href="#">Тест 2</a>
+                                    <a href="#">Тест 3</a>
+                                    <a href="#">Тест 4</a>
+                                    <a href="#">Тест 5</a>
+                                    <a href="#">Тест 6</a>
+                                    <a href="#">Тест 7</a>
+                                    <a href="#">Тест 8</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Игрушки</p>
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#toTop"></use>
+                                </svg>
+                            </div>
+                            <div class="header__li-wrapper">
+                                <button class="header__menu-back back-twoLevel">Назад</button>
+                                <div class="header__li-init" data-simplebar>
+                                    <h2 class="title">Игрушки</h2>
+                                    <a href="#">Тест 1</a>
+                                    <a href="#">Тест 2</a>
+                                    <a href="#">Тест 3</a>
+                                </div>
+                            </div>
+                        </li>
+                        <a href="#" class="header__menu-li">
+                            <div class="header__menu-info flex cv sb">
+                                <p>Просто ссылка</p>
+                            </div>
+                        </a>
+                    </ul>
+                </div>
+                <div class="header__menu-item">
+                    <a class="title" href="./proposal.html">Мебель под заказ</a>
+                </div>
+                <div class="header__menu-item">
+                    <a class="title" href="#">Антиквариат</a>
+                </div>
+                <div class="header__menu-item">
+                    <a class="title" href="#">О магазине</a>
+                </div>
+                <div class="header__menu-item">
+                    <a class="title" href="#">Статьи</a>
+                </div>
+                <div class="header__menu-item">
+                    <a class="title" href="./contacts.html">Контакты</a>
+                </div>
+            </div>
+        </div>
+        <div class="header__menu-bottom flex sb">
+            <div class="header__menu-social">
+                <a href="#" class="flex-cc" rel="nofollow">
+                    <svg class="icon">
+                        <use xlink:href="img/icons/icons.svg#social-tel"></use>
+                    </svg>
+                </a>
+                <a href="#" class="flex-cc" rel="nofollow">
+                    <svg class="icon">
+                        <use xlink:href="img/icons/icons.svg#social-ws"></use>
+                    </svg>
+                </a>
+            </div>
+            <a href="#" class="header__menu-address">
+                ул. Новопесчаная,  д. 23, корп.4
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="modal modal-right modal-price" data-modal="3">
+    <div class="modal__close">
+        <svg class="icon modal__cross js-modal-close">
+            <use xlink:href="img/icons/icons.svg#close-icon"></use>
+        </svg>
+    </div>
+    <div class="modal__wrapper modal-contact modal-start">
+       <p class="modal-price__quantity">
+            В избранном 5 товаров
+       </p>
+       <div class="modal-price__list" data-simplebar>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods1.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods1.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Металл
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <button class="cart-buy">
+                            <svg class="icon icon-shop">
+                                <use xlink:href="img/icons/icons.svg#cart-buy"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods6.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods6.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Стол обеденный раздвижной
+                            </div>
+                            <div class="cart__material">
+                                Металл, дерево, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <button class="cart-buy">
+                            <svg class="icon icon-shop">
+                                <use xlink:href="img/icons/icons.svg#cart-buy"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img//proposal/proposal-one.webp" type="image/webp"><img class="cart__img-item element-animation" src="img//proposal/proposal-one.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Статуэтка Корова
+                            </div>
+                            <div class="cart__material">
+                                Металл, дерево, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <button class="cart-buy">
+                            <svg class="icon icon-shop">
+                                <use xlink:href="img/icons/icons.svg#cart-buy"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods14.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods14.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Металл, камень
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <button class="cart-buy">
+                            <svg class="icon icon-shop">
+                                <use xlink:href="img/icons/icons.svg#cart-buy"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods15.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods15.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Бронза, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <button class="cart-buy">
+                            <svg class="icon icon-shop">
+                                <use xlink:href="img/icons/icons.svg#cart-buy"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods16.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods16.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Бронза
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <button class="cart-buy">
+                            <svg class="icon icon-shop">
+                                <use xlink:href="img/icons/icons.svg#cart-buy"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods17.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods17.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Бронза, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <button class="cart-buy">
+                            <svg class="icon icon-shop">
+                                <use xlink:href="img/icons/icons.svg#cart-buy"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods18.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods18.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Бронза, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <button class="cart-buy">
+                            <svg class="icon icon-shop">
+                                <use xlink:href="img/icons/icons.svg#cart-buy"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="favourites-btn">
+        <button class="shop-btn favourites-btn__add">
+            Добавить всё в корзину
+        </button>
+        <button class="shop-btn favourites-btn__remove">
+            Очистить избранное
+        </button>
+    </div>
+</div>
+<div class="modal modal-right modal-price basket-modal" data-modal="4">
+    <div class="modal__close">
+        <svg class="icon modal__cross js-modal-close">
+            <use xlink:href="img/icons/icons.svg#close-icon"></use>
+        </svg>
+    </div>
+    <div class="modal__wrapper modal-contact modal-start">
+       <p class="modal-price__quantity">
+            5 товаров на 2 245 ₽
+       </p>
+       <div class="modal-price__list" data-simplebar>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods1.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods1.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Металл
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <div class="quantity">
+                            <button class="quantity__del">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-del"></use>
+                                </svg>
+                            </button>
+                            <div class="quantity__number">
+                                1
+                            </div>
+                            <button class="quantity__add">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-add"></use>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods6.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods6.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Стол обеденный раздвижной
+                            </div>
+                            <div class="cart__material">
+                                Металл, дерево, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <div class="quantity">
+                            <button class="quantity__del">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-del"></use>
+                                </svg>
+                            </button>
+                            <div class="quantity__number">
+                                1
+                            </div>
+                            <button class="quantity__add">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-add"></use>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img//proposal/proposal-one.webp" type="image/webp"><img class="cart__img-item element-animation" src="img//proposal/proposal-one.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Статуэтка Корова
+                            </div>
+                            <div class="cart__material">
+                                Металл, дерево, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <div class="quantity">
+                            <button class="quantity__del">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-del"></use>
+                                </svg>
+                            </button>
+                            <div class="quantity__number">
+                                1
+                            </div>
+                            <button class="quantity__add">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-add"></use>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods14.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods14.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Металл, камень
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <div class="quantity">
+                            <button class="quantity__del">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-del"></use>
+                                </svg>
+                            </button>
+                            <div class="quantity__number">
+                                1
+                            </div>
+                            <button class="quantity__add">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-add"></use>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods15.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods15.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Бронза, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <div class="quantity">
+                            <button class="quantity__del">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-del"></use>
+                                </svg>
+                            </button>
+                            <div class="quantity__number">
+                                1
+                            </div>
+                            <button class="quantity__add">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-add"></use>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods16.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods16.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Бронза
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <div class="quantity">
+                            <button class="quantity__del">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-del"></use>
+                                </svg>
+                            </button>
+                            <div class="quantity__number">
+                                1
+                            </div>
+                            <button class="quantity__add">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-add"></use>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods17.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods17.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Бронза, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <div class="quantity">
+                            <button class="quantity__del">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-del"></use>
+                                </svg>
+                            </button>
+                            <div class="quantity__number">
+                                1
+                            </div>
+                            <button class="quantity__add">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-add"></use>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart modal-price__cart">
+                <div class="modal-price__img">
+                    <picture><source srcset="img/goods/goods18.webp" type="image/webp"><img class="cart__img-item element-animation" src="img/goods/goods18.png" alt="img"></picture>
+                </div>
+                <div class="modal-price__info">
+                    <div class="modal-price__wrapper flex sb cv">
+                        <div class="modal-price__title">
+                            <div class="cart__name">
+                                Браслет
+                            </div>
+                            <div class="cart__material">
+                                Бронза, краска
+                            </div>
+                        </div>
+                        <button class="modal-price__delete">
+                            <svg class="icon">
+                                <use xlink:href="img/icons/icons.svg#basket-del"></use>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="cart__wrapper">
+                        <div class="cart__price">145 000 ₽</div>
+                        <div class="quantity">
+                            <button class="quantity__del">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-del"></use>
+                                </svg>
+                            </button>
+                            <div class="quantity__number">
+                                1
+                            </div>
+                            <button class="quantity__add">
+                                <svg class="icon">
+                                    <use xlink:href="img/icons/icons.svg#quantity-add"></use>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="favourites-btn basket go-arrange">
+        <div class="basket__wrapper">
+            <p class="basket__order">
+                Ваш заказ
+            </p>
+            <div class="basket__list">
+                <div class="basket__info flex cv sb">
+                    <p>
+                        Товары (5)
+                    </p>
+                    <p class="fw-600">
+                        12 299 ₽
+                    </p>
+                </div>
+                <div class="basket__info flex cv sb">
+                    <p>
+                        Скидка:
+                    </p>
+                    <p class="gray-main">
+                        -299 ₽
+                    </p>
+                </div>
+            </div>
+            <div class="basket__result flex cv sb">
+                <p>Итого:</p>
+                <p>2 245 ₽</p>
+            </div>
+        </div>
+        <button class="shop-btn">
+            Перейти к оформлению
+        </button>
+    </div>
+    <div class="basket-buy">
+        <p class="normal-title">
+            Оформление заказа
+        </p>
+        <div class="basket-buy__wrapper" data-simplebar>
+            <p class="basket-buy__text">
+                Получатель
+            </p>
+            <div class="basket-buy__recipient">
+                <div class="block-name">
+                    <input type="text" placeholder="ФИО*" class="basker-input necessarily">
+                    <p class="text-error">Поле обязательно к заполнению</p>
+                </div>
+                <div class="block-name">
+                    <input type="tel" placeholder="Телефон*" class="basker-input form__tel necessarily">
+                    <p class="text-error">Поле обязательно к заполнению</p>
+                </div>
+                <input type="email" placeholder="E-mail" class="basker-input">
+            </div>
+            <p class="basket-buy__text">
+                Адрес доставки
+            </p>
+            <div class="basket-buy__address">
+                <div class="block-name">
+                    <input type="text" placeholder="Город*" class="basker-input necessarily">
+                    <p class="text-error">Поле обязательно к заполнению</p>
+                </div>
+                <div class="block-name">
+                    <input type="text" placeholder="Улица*" class="basker-input necessarily">
+                    <p class="text-error">Поле обязательно к заполнению</p>
+                </div>
+                <div class="basket-buy__house">
+                    <input type="text" placeholder="Дом" class="basker-input">
+                    <input type="text" placeholder="Корпус" class="basker-input">
+                    <input type="text" placeholder="Квартира" class="basker-input">
+                </div>
+                <textarea placeholder="Комментарий к доставке"></textarea>
+            </div>
+            <div class="basket-buy__bottom">
+                <div class="basket__wrapper">
+                    <p class="basket__order">
+                        Ваш заказ
+                    </p>
+                    <div class="basket__list">
+                        <div class="basket__info flex cv sb">
+                            <p>
+                                Товары (5)
+                            </p>
+                            <p class="fw-600">
+                                12 299 ₽
+                            </p>
+                        </div>
+                        <div class="basket__info flex cv sb">
+                            <p>
+                                Доставка
+                            </p>
+                            <p class="fw-600">
+                                600 ₽
+                            </p>
+                        </div>
+                        <div class="basket__info flex cv sb">
+                            <p>
+                                Скидка:
+                            </p>
+                            <p class="gray-main">
+                                -299 ₽
+                            </p>
+                        </div>
+                    </div>
+                    <div class="basket__result flex cv sb">
+                        <p>Итого:</p>
+                        <p>2 245 ₽</p>
+                    </div>
+                </div>
+                <button class="shop-btn go-buy">
+                    Оформить заказ
+                </button>
+                <div class="form__acceptance flex cv">
+                    <label class="chek-container">
+                        <input type="checkbox" class="form__chekbox">
+                        <span class="checkmark"></span>
+                    </label>
+                    <p>
+                        Я согласен с условиями <a href="#" target="_blank">пользовательского соглашения.</a>
+                    </p>
+                    <p class="text-error">Поле обязательно к заполнению</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="basket-thx">
+        <h2 class="normal-title">
+            Спасибо!
+        </h2>
+        <p class="gray-key">
+            Мы скоро свяжется с вами
+        </p>
+        <p>
+            Ваш заказ № 01452 от 01.01.2021 г.
+        </p>
+        <button class="shop-btn js-modal-close">
+            Хорошо
+        </button>
+    </div>
+</div>
+
+<div class="cookie">
+    <p>Продолжая использовать наш сайт, вы даете согласие на обработку файлов cookie, которые обеспечивают правильную работу сайта.</p>
+    <button class="cookie__accept">Ок</button>
+</div>
+ 
+<!-- Подложка под модальным окном -->
+<div class="overlay js-overlay-modal"></div>
+<script src="js/app.min.js?_v=20221026181425"></script>
+<script src="js/form/form.js?_v=20221026181425"></script>
+	</body>
+</html>
